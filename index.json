@@ -18,6 +18,22 @@
       "baseUrl": "https://miruro.cx",
       "iconUrl": "https://miruro.cx/icon-dark-1024x1024.png",
       "updatedAt": "2026-12-26T18:22:58Z"
+    },
+    {
+      "id": "anivault",
+      "name": "Anivault",
+      "mediaType": "anime",
+      "version": "1.0.0",
+      "lang": "en",
+      "isNsfw": false,
+      "audioModes": [
+        "sub",
+        "dub"
+      ],
+      "scriptPath": "modules/anivault.js",
+      "baseUrl": "https://anivault.bz",
+      "iconUrl": "https://anivault.bz/branding/pikachu.png",
+      "updatedAt": "2026-12-26T19:49:15Z"
     }
   ]
 }
