@@ -50,6 +50,19 @@
       "baseUrl": "https://watchhentai.net",
       "iconUrl": "https://watchhentai.net/favicon.ico",
       "updatedAt": "2026-12-27T04:47:31Z"
+    },
+    {
+      "id": "manhwa18",
+      "name": "Manhwa18",
+      "mediaType": "manga",
+      "version": "1.0.0",
+      "lang": "en",
+      "isNsfw": true,
+      "audioModes": [],
+      "scriptPath": "modules/manhwa18.js",
+      "baseUrl": "https://manhwa18.cc",
+      "iconUrl": "https://manhwa18.cc/images/favicon-160x160.png",
+      "updatedAt": "2026-12-27T05:04:04Z"
     }
   ]
 }
