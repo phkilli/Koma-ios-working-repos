@@ -34,6 +34,22 @@
       "baseUrl": "https://anivault.bz",
       "iconUrl": "https://anivault.bz/branding/pikachu.png",
       "updatedAt": "2026-12-26T19:49:15Z"
+    },
+    {
+      "id": "watchhentai",
+      "name": "Watchhentai",
+      "mediaType": "anime",
+      "version": "1.0.0",
+      "lang": "en",
+      "isNsfw": true,
+      "audioModes": [
+        "sub",
+        "dub"
+      ],
+      "scriptPath": "modules/watchhentai.js",
+      "baseUrl": "https://watchhentai.net",
+      "iconUrl": "https://watchhentai.net/favicon.ico",
+      "updatedAt": "2026-12-27T04:47:31Z"
     }
   ]
 }
